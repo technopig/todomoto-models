@@ -1,0 +1,161 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                  MOTORCYCLE SHOP COMPENSATION SIMULATOR                    ║
+║                           QUICK START GUIDE                               ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+🚀 START THE APP (one time setup)
+────────────────────────────────────────────────────────────────────────────
+
+  cd /Users/sam/projects/_random/todomoto
+  python3 -m venv venv
+  source venv/bin/activate
+  pip install -r requirements.txt
+  streamlit run app.py
+
+Then open: http://localhost:8501
+
+🚀 START THE APP (after first setup)
+────────────────────────────────────────────────────────────────────────────
+
+  cd /Users/sam/projects/_random/todomoto
+  source venv/bin/activate
+  streamlit run app.py
+
+Then open: http://localhost:8501
+
+════════════════════════════════════════════════════════════════════════════
+
+🎯 THE FIVE MODELS AT A GLANCE
+────────────────────────────────────────────────────────────────────────────
+
+Model A: Pure Billable Hours
+  → Simple: pay splits by billable hours only
+  → Risk: junior gets $0 on all-complex weeks
+  → Best for: weeks with guaranteed job mix
+
+Model B: Billable + Admin Split (YOUR IDEA!)
+  → Flexible: configure % to billable, % to admin
+  → Trade-off: middle ground between efficiency and fairness
+  → Best for: shops that do lots of admin work
+
+Model C: Guaranteed Base + Bonus (JUNIOR'S SAFETY NET)
+  → Protective: junior always gets $400/week base
+  → Fair: remaining split by billable hours
+  → Best for: protecting on slow/complex weeks
+
+Model D: Tiered Rates
+  → Skill-based: different $/hr for senior vs junior
+  → Recognition: senior rate 40, junior rate 25, admin 20
+  → Best for: growing junior mechanic into the role
+
+Model E: Equal Split
+  → Pure fairness: everyone gets 1/3 regardless
+  → Simplicity: easiest to explain and implement
+  → Best for: partners who want pure equity
+
+════════════════════════════════════════════════════════════════════════════
+
+📊 TAB QUICK REFERENCE
+────────────────────────────────────────────────────────────────────────────
+
+Tab 1: Custom Scenario
+  └─ Test YOUR numbers (revenue, expenses, hours)
+  └─ See pay under all 5 models instantly
+  └─ Adjust sliders, watch charts update in real-time
+
+Tab 2: Junior Risk Analysis ⭐ THE ANXIETY TEST
+  └─ Drag slider from "all easy" → "all complex"
+  └─ Watch how each model protects the junior
+  └─ Model C line stays flat at $400 (protection)
+  └─ Model A line drops to $0 (the risk)
+
+Tab 3: Scenario Grid
+  └─ See all 6 scenarios × 5 models at once
+  └─ Heatmap (quick) or grouped bars (detailed)
+  └─ Spot patterns: which model is most stable?
+
+════════════════════════════════════════════════════════════════════════════
+
+🎓 MEETING PLAYBOOK (60 minutes)
+────────────────────────────────────────────────────────────────────────────
+
+1. CALIBRATE (5 min)
+   → Tab 1: Set YOUR revenue & expenses
+   → Adjust hours to match reality
+   → Now you have a personalized baseline
+
+2. UNDERSTAND THE RISK (10 min)
+   → Tab 2: Junior Risk Analysis
+   → Drag slider all the way right (100% complex)
+   → Ask junior: "At what pay level would you worry?"
+   → Adjust "Safety Floor" to match
+
+3. TEST EDGE CASES (10 min)
+   → Tab 1: All-admin week (set all billable to 0)
+   → Tab 1: Slow week (cut revenue in half)
+   → Tab 1: Boom week (double revenue)
+   → Who suffers most? Who benefits most?
+
+4. COMPARE SIDE-BY-SIDE (10 min)
+   → Tab 3: Grouped Bars view
+   → For each person: which models keep income stable?
+   → Which model feels fairest overall?
+
+5. NARROW DOWN (15 min)
+   → Pick 2-3 finalist models
+   → Deep dive with custom scenarios
+   → Try a hybrid approach
+
+6. DECIDE & DOCUMENT (10 min)
+   → Write down the exact model you chose
+   → Note any parameters (Model B: 70% billable, 20% admin)
+   → Agree on review date (6 months? quarterly?)
+
+════════════════════════════════════════════════════════════════════════════
+
+💡 KEY INSIGHTS
+────────────────────────────────────────────────────────────────────────────
+
+Billable Hours vs Clock Hours
+  • Senior 1 works 30 actual hours, bills 35 hours = 117% efficiency (fast!)
+  • Junior works 14 actual hours, bills 10 hours = 71% efficiency (learning)
+  • All models PAY ON BILLABLE HOURS, not clock hours
+  • Efficiency % is just a visual metric of how fast someone works
+
+The Distributable
+  • Revenue - Expenses = Distributable
+  • This is what actually gets split among the three
+  • Example: $6,000 revenue - $1,200 expenses = $4,800 distributable
+
+Model C: The Safety Floor
+  • Every mechanic gets a guaranteed base draw first ($400/week)
+  • Then remaining $ splits by billable hours
+  • Junior is protected on bad weeks, seniors earn bonus on good weeks
+  • This directly addresses the junior's anxiety
+
+════════════════════════════════════════════════════════════════════════════
+
+❓ QUICK TROUBLESHOOTING
+────────────────────────────────────────────────────────────────────────────
+
+App won't start?
+  → Make sure you ran: source venv/bin/activate
+  → Check that streamlit is installed: pip install streamlit
+  → Restart the app: Ctrl+C, then streamlit run app.py
+
+Numbers look weird?
+  → Check that revenue > expenses
+  → Check that hours are reasonable (usually 0-50 per mechanic)
+  → Adjust the "Safety Floor" slider if the red line seems off
+
+Want to export results?
+  → Take screenshots of the charts
+  → Or manually write down the numbers from Tab 1 and Tab 3
+
+Need help?
+  → See README.md (technical) or MEETING_GUIDE.md (how to use)
+
+════════════════════════════════════════════════════════════════════════════
+
+✓ You're ready to go! Open http://localhost:8501 and start exploring. 🏍️
+
